@@ -4,6 +4,7 @@ I’m a B.Tech student in Computer Science and Engineering (Artificial Intellige
 
 ## Explore my work
 
+- [ElderGuard](https://github.com/wasibjavatech/Portfolio/tree/main/ElderGuard) — A fall detection prototype using MediaPipe, Python and SQLite. Try the camera-free simulation to see how the check-in and incident log work.
 - [Java programming](https://github.com/wasibjavatech/JavaProgramming) — Compare loop structures through number and digit problems.
 - [LeetCode solutions](https://github.com/wasibjavatech/LeetCode-Submission) — Browse Java solutions by topic, including arrays, linked lists and dynamic programming.
 - [Portfolio](https://github.com/wasibjavatech/Portfolio) — See how I built a responsive personal site with HTML, CSS and JavaScript.
