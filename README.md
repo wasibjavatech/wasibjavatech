@@ -1,19 +1,15 @@
-#  Hi , I'm Wasib Khan
-**A passionate Software Engineer || Artificial Intelligence Engineer || From Uttar Pradesh , India**
+# Hi, I’m Wasib Khan
 
-Email Me 👉 ✉️ **khanwasib81@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+I’m a B.Tech student in Computer Science and Engineering (Artificial Intelligence) at TIT Excellence, Bhopal. I’m looking for software development internships and learning Java full-stack development and machine learning.
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Java full stack & ML
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** khanwasib81@gmail.com
-- 😄 **Pronouns:** Wasib khan
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+## Explore my work
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1DPZfFUhnw/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wasssuuu_13) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/wasib-khan-a419732a6) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@wasib_pathan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khanwasib81@gmail.com) 
+- [Java programming](https://github.com/wasibjavatech/JavaProgramming) — Compare loop structures through number and digit problems.
+- [LeetCode solutions](https://github.com/wasibjavatech/LeetCode-Submission) — Browse Java solutions by topic, including arrays, linked lists and dynamic programming.
+- [Portfolio](https://github.com/wasibjavatech/Portfolio) — See how I built a responsive personal site with HTML, CSS and JavaScript.
+
+## Connect with me
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/share/1DPZfFUhnw/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wasssuuu_13) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/wasib-khan-a419732a6) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/wasib_pathan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:khanwasib81@gmail.com) 
 
 <!-- Snake Game Repo View -->
 
